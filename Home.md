@@ -18,7 +18,7 @@ Follow these steps and you should be up and running with Genetic Algorithm Robot
 Ask a question, make a suggestion, share a project...
 
 * Create an issue
-*     Share your project on the forum
+* Share your project on the forum
 
 ### Useful stuff
 
