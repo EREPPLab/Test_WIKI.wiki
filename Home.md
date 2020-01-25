@@ -1,0 +1,26 @@
+Welcome to the Genetic Algorithm Robot! Here you can find everything you need to get up and running with GA Robot.
+
+If you run into any issues, please let us know!
+
+### Getting started
+
+    We recommend following the Getting Started with Genetic Algorithm Robot before moving on to editing the project code. This will make sure you are familiar with the Genetic Algorithm Robot and standard operation.
+
+Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
+
+    Get parts from the bill of materials
+    Follow the hardware setup
+    Follow the software setup
+    Run through the examples
+
+### Getting involved
+
+Ask a question, make a suggestion, share a project...
+
+    Create an issue
+    Share your project on the forum
+
+### Useful stuff
+
+    
+
