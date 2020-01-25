@@ -8,17 +8,17 @@ If you run into any issues, please let us know!
 
 Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
 
-1. Get parts from the bill of materials
-2. Follow the hardware setup
-3. Follow the software setup
-4. Run through the examples
+     1. Get parts from the bill of materials
+     2. Follow the hardware setup
+     3. Follow the software setup
+     4. Run through the examples
 
 ### Getting involved
 
 Ask a question, make a suggestion, share a project...
 
-* Create an issue
-* Share your project on the forum
+     * Create an issue
+     * Share your project on the forum
 
 ### Useful stuff
 
