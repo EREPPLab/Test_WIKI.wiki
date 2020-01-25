@@ -8,7 +8,7 @@ We recommend following the Getting Started with Genetic Algorithm Robot before m
 
 Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
 
-1. Get parts from the [bill of materials](https://github.com/EREPPLab/Test_WIKI/wiki/Bill-of-Materials)
+1. Get parts from the [bill of materials](https://github.com/EREPPLab/Test_WIKI/wiki/Bill-of-Materials-(%22Parts-List%22))
 2. Follow the hardware setup
 3. Follow the software setup
 4. Run through the examples
