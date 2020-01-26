@@ -2,3 +2,114 @@ This page lists everything you need to build Genetic Algorithm Robot, along with
 
 Some of the parts are 3D printed. We provide the STL files needed to print these parts. Please see our [3d printing page](https://github.com/EREPPLab/Test_WIKI/wiki/3D-Printing) for tips on printing.
 
+
+<table>
+<thead>
+<tr>
+<th><strong>Part</strong></th>
+<th align="right"><strong>Quantity</strong></th>
+<th align="right"><strong>Cost</strong></th>
+<th><strong>URL</strong></th>
+<th><strong>Notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jetson Nano</td>
+<td align="right">1</td>
+<td align="right">$99.00</td>
+<td><a href="https://developer.nvidia.com/embedded/buy/jetson-nano-devkit" rel="nofollow">NVIDIA</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Micro SD card</td>
+<td align="right">1</td>
+<td align="right">$13.99</td>
+<td><a href="https://amzn.to/2Us6bOv" rel="nofollow">Amazon</a></td>
+<td>64GB</td>
+</tr>
+<tr>
+<td>Power supply</td>
+<td align="right">1</td>
+<td align="right">$7.50</td>
+<td><a href="http://bit.ly/af1995" rel="nofollow">Adafruit</a></td>
+<td>Micro USB, 5V, 2.5A</td>
+</tr>
+<tr>
+<td>Motor</td>
+<td align="right">2</td>
+<td align="right">$5.90</td>
+<td>
+<a href="http://adafru.it/3777" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2MYln32" rel="nofollow">Amazon(1)</a>, <a href="https://amzn.to/2MU9zPb" rel="nofollow">Amazon(2)</a>
+</td>
+<td>"TT" form factor</td>
+</tr>
+<tr>
+<td>Motor Driver</td>
+<td align="right">1</td>
+<td align="right">$19.95</td>
+<td>
+<a href="http://adafru.it/2927" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2GvJhBA" rel="nofollow">Amazon</a>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>Caster ball</td>
+<td align="right">1</td>
+<td align="right">$6.30</td>
+<td><a href="http://amzn.com/B01N2S7CX6/" rel="nofollow">Amazon</a></td>
+<td>1-inch diameter</td>
+</tr>
+<tr>
+<td>Battery</td>
+<td align="right">1</td>
+<td align="right">$15.99</td>
+<td><a href="https://amzn.to/2WRcIUe" rel="nofollow">Amazon</a></td>
+<td>2x 5V/3A output, 10,000mAh</td>
+</tr>
+<tr>
+<td>USB cable pack</td>
+<td align="right">1</td>
+<td align="right">$6.99</td>
+<td><a href="http://amzn.com/B01N337FQF/" rel="nofollow">Amazon</a></td>
+<td>Type A to Micro, right angle</td>
+</tr>
+<tr>
+<td>
+<em>PiOLED</em> display</td>
+<td align="right">1</td>
+<td align="right">$14.95</td>
+<td>
+<a href="http://adafru.it/3527" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2GgxUxX" rel="nofollow">Amazon</a>
+</td>
+<td></td>
+</tr>
+<tr>
+<td>
+<em>PiOLED</em> header</td>
+<td align="right">1</td>
+<td align="right">$5.95</td>
+<td>
+<a href="http://adafru.it/1541" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2taLSJf" rel="nofollow">Amazon</a>, <a href="https://www.sparkfun.com/products/12792" rel="nofollow">Sparkfun</a>
+</td>
+<td>2x(3+) right angle male</td>
+</tr>
+<tr>
+<td>Chassis</td>
+<td align="right">1</td>
+<td align="right">--</td>
+<td><a href="../../jetbot/blob/master/assets/chassis.stl">STL file</a></td>
+<td>see <a href="3d-printing">3D printing</a>
+</td>
+</tr>
+<tr>
+<td>Camera Mount</td>
+<td align="right">1</td>
+<td align="right">--</td>
+<td><a href="../../jetbot/blob/master/assets/camera_mount.stl">STL file</a></td>
+<td>see <a href="3d-printing">3D printing</a>
+</td>
+</tr>
+</tbody>
+</table>
+
