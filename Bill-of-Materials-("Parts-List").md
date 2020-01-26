@@ -15,25 +15,25 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 </thead>
 <tbody>
 <tr>
-<td>Jetson Nano</td>
+<td>50mm Ducted Fan and ESC</td>
 <td align="right">1</td>
-<td align="right">$99.00</td>
-<td><a href="https://developer.nvidia.com/embedded/buy/jetson-nano-devkit" rel="nofollow">NVIDIA</a></td>
+<td align="right">$49,27</td>
+<td><a href="https://www.amazon.com/gp/product/B073VK9TRG/">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
-<td>Micro SD card</td>
+<td>Arduino Uno</td>
 <td align="right">1</td>
-<td align="right">$13.99</td>
-<td><a href="https://amzn.to/2Us6bOv" rel="nofollow">Amazon</a></td>
-<td>64GB</td>
+<td align="right">$18.00</td>
+<td><a href="https://www.amazon.com/Arduino-A000066-ARDUINO-UNO-R3">Amazon</a></td>
+<td>Requires Cable Purchase</td>
 </tr>
 <tr>
 <td>Power supply</td>
 <td align="right">1</td>
-<td align="right">$7.50</td>
-<td><a href="http://bit.ly/af1995" rel="nofollow">Adafruit</a></td>
-<td>Micro USB, 5V, 2.5A</td>
+<td align="right">$79.99</td>
+<td><a href="https://www.amazon.com/Adjustable-Eventek-KPS3010D-Switching-Regulated/dp/B073TW8H2S/">Amazon</a></td>
+<td>30 Volt 10Amp</td>
 </tr>
 <tr>
 <td>Motor</td>
