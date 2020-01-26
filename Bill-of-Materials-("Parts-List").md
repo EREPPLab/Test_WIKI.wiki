@@ -45,11 +45,11 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td>16 Gauge is required for motor cables</td>
 </tr>
 <tr>
-<td>Motor Driver</td>
+<td>Bullet Banana Connectors</td>
 <td align="right">1</td>
-<td align="right">$19.95</td>
+<td align="right">$6.98</td>
 <td>
-<a href="http://adafru.it/2927" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2GvJhBA" rel="nofollow">Amazon</a>
+<a href="https://www.amazon.com/Hobbypark-Female-Connectors-Battery-Electric/dp/B071G173ZW/">Amazon</a>
 </td>
 <td></td>
 </tr>
