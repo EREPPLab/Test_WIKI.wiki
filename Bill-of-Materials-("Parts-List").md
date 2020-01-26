@@ -24,9 +24,9 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <tr>
 <td>Arduino Uno</td>
 <td align="right">1</td>
-<td align="right">$18.00</td>
-<td><a href="https://www.amazon.com/Arduino-A000066-ARDUINO-UNO-R3">Amazon</a></td>
-<td>Requires Cable Purchase</td>
+<td align="right">$10.99</td>
+<td><a href="https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/">Amazon</a></td>
+<td></td>
 </tr>
 <tr>
 <td>Power supply</td>
