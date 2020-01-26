@@ -15,9 +15,9 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 </thead>
 <tbody>
 <tr>
-<td>50mm Ducted Fan and ESC</td>
+<td>50mm Ducted Fan with ESC</td>
 <td align="right">1</td>
-<td align="right">$49,27</td>
+<td align="right">$49.27</td>
 <td><a href="https://www.amazon.com/gp/product/B073VK9TRG/">Amazon</a></td>
 <td></td>
 </tr>
@@ -36,13 +36,13 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td>30 Volt 10Amp</td>
 </tr>
 <tr>
-<td>Motor</td>
+<td>16 G Power Cables</td>
 <td align="right">2</td>
 <td align="right">$5.90</td>
 <td>
-<a href="http://adafru.it/3777" rel="nofollow">Adafruit</a>, <a href="https://amzn.to/2MYln32" rel="nofollow">Amazon(1)</a>, <a href="https://amzn.to/2MU9zPb" rel="nofollow">Amazon(2)</a>
+<a href="https://www.amazon.com/Copper-Aluminum-Automotive-Primary-Remote/dp/B01NCSJZWM/">Amazon</a>
 </td>
-<td>"TT" form factor</td>
+<td>16 Gauge is required for motor cables</td>
 </tr>
 <tr>
 <td>Motor Driver</td>
