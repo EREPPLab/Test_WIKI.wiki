@@ -37,8 +37,8 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 </tr>
 <tr>
 <td>16 G Power Cables</td>
-<td align="right">2</td>
-<td align="right">$5.90</td>
+<td align="right">1</td>
+<td align="right">$19.95</td>
 <td>
 <a href="https://www.amazon.com/Copper-Aluminum-Automotive-Primary-Remote/dp/B01NCSJZWM/">Amazon</a>
 </td>
