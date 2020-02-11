@@ -11,7 +11,13 @@
 </thead>
 <tbody>
 <tr>
-<td>GA Robot</td>
+<td>GA Front Test Stand</td>
+<td align="right">1</td>
+<td><a href="thingverse link">Amazon</a></td>
+<td></td>
+</tr>
+<tr>
+<td>GA Front Back Stand</td>
 <td align="right">1</td>
 <td><a href="thingverse link">Amazon</a></td>
 <td></td>
@@ -23,5 +29,10 @@
 <td></td>
 </tr>
 <tr>
+<td>Hole Guide</td>
+<td align="right">1</td>
+<td><a href="thingverse link">Amazon</a></td>
+<td></td>
+</tr>
 
 pass
