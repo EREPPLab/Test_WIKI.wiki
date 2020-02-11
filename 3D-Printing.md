@@ -12,11 +12,13 @@
 <tr>
 <td>GA Front Test Stand</td>
 <td align="right">1</td>
+<td><a href="https://www.thingiverse.com/thing:4157690">Thingverse</a></td>
 <td></td>
 </tr>
 <tr>
 <td>GA Front Back Stand</td>
 <td align="right">1</td>
+<td><a href="thingverse link">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
