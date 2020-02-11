@@ -13,15 +13,13 @@
 <tr>
 <td>GA Robot</td>
 <td align="right">1</td>
-<td align="right">$49.27</td>
-<td><a href="https://www.amazon.com/gp/product/B073VK9TRG/">Amazon</a></td>
+<td><a href="thingverse link">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
 <td>Duct Fan Mount</td>
 <td align="right">1</td>
-<td align="right">$10.99</td>
-<td><a href="https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/">Amazon</a></td>
+<td><a href="thingverse link">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
