@@ -2,7 +2,7 @@
 <table>
 <thead>
 <tr>
-<th><strong>Part</strong></th>
+<th><strong>3D Printed Part</strong></th>
 <th align="right"><strong>Quantity</strong></th>
 <th><strong>URL</strong></th>
 <th><strong>Notes</strong></th>
