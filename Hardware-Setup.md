@@ -14,8 +14,8 @@ To build the GA Robot you'll need the following tools
     - 2x 8 pin male connectors 
 
 3. Solder on Female JSD Connectors to the Arduino Shield
-* 4 Pin Female JSD connector facing the center of the Arduino Shield
-* 3 Pin Female JSD connector facing outward of the Arduino Shield
+    - 4 Pin Female JSD connector facing the center of the Arduino Shield
+    - 3 Pin Female JSD connector facing outward of the Arduino Shield
 
 
 ## Electrical Wires
