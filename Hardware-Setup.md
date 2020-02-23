@@ -5,7 +5,7 @@ This page details the hardware setup instructions for creating GA Robot
 
 ## **Electronics**
 ### Arduino Shield 
-Step 1 - Solder on male connector pins
+Step 1 - Solder on male connector pins to the Arduino Shield
 * Left side of the Arduino Shield 
     -  Top 7 pin connector 
     -  Bottom 6 pin connector
