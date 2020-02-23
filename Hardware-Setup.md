@@ -1,6 +1,6 @@
 This page details the hardware setup instructions for creating GA Robot
 
-# Tools Needed
+## Tools Needed
 
 
 ## **Electronics**
