@@ -15,8 +15,8 @@ Step 1 - Solder on male connector pins to the Arduino Shield
     - 2x 8 pin connectors 
 
 Step 2 - Solder on Female JSD Connectors to the Arduino Shield
-* Solder on Female 4 Pin JSD connector in the middle facing the center of the Arduino Shield
-Solder on 
+* 4 Pin Female JSD connector facing the center of the Arduino Shield
+
 
 ### Electrical Wires
 
