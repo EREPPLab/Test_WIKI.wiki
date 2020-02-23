@@ -1,11 +1,11 @@
 This page details the hardware setup instructions for creating GA Robot
 
-# Tools Needed
+## Tools Needed
 
 
-# **Electronics**
-## Arduino Shield 
-Step 1 - Solder on male connector pins to the Arduino Shield
+## **Electronics**
+### Arduino Shield 
+### Step 1 - Solder on male connector pins to the Arduino Shield
 * Left side of the Arduino Shield 
     -  Top 7 pin connector 
     -  Bottom 6 pin connector
@@ -14,18 +14,18 @@ Step 1 - Solder on male connector pins to the Arduino Shield
 * Right side of the Arduino Shield
     - 2x 8 pin connectors 
 
-Step 2 - Solder on Female JSD Connectors to the Arduino Shield
+### Step 2 - Solder on Female JSD Connectors to the Arduino Shield
 * 4 Pin Female JSD connector facing the center of the Arduino Shield
 * 3 Pin Female JSD connector facing outward of the Arduino Shield
 
 
-# Electrical Wires
+## Electrical Wires
 
 
-# **3D Prints**
+## **3D Prints**
 [3D Printing Page](https://github.com/EREPPLab/Test_WIKI/wiki/3d-printing)
 
 
 
 
-# **Hardware Assembly**
+## **Hardware Assembly**
