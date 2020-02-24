@@ -5,6 +5,7 @@ To build the GA Robot you'll need the following tools
 
 ## **Electronics**
 ### Arduino Shield 
+![](![Arduino_Shield_Pin_Layout](https://user-images.githubusercontent.com/60016577/75122782-478cf480-566f-11ea-9f02-c296e19fc999.JPG))
 ### Step 1 - Solder on connector pins to the Arduino Shield
 1. Left side of the Arduino Shield 
     -  Top 7 pin male connector 
