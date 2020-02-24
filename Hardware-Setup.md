@@ -20,6 +20,10 @@ To build the GA Robot you'll need the following tools
 
 
 ## Electrical Wires
+1. Create 1 wire composed of 4 internal wires with male 4 pin JSD connector on each end
+
+2. Create 3 separate wires that run the length of carbon fiber tube to connect from the EDF to the ESC.
+    - Each wire has one end with female 3.5mm bullet connectors and the other end with male 3.5mm bullet connectors
 
 
 ## **3D Prints**
