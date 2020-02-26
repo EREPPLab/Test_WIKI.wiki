@@ -49,7 +49,7 @@ __(add images of wires and which connectors)__
 
 
 ## **3D Prints**
-###Visit the 3D printing page below if you have not already 3D printed your parts
+### Visit the 3D printing page below if you have not already 3D printed your parts
 [3D Printing Page](https://github.com/EREPPLab/Test_WIKI/wiki/3d-printing)
 
 ### 3D Print Assembly
