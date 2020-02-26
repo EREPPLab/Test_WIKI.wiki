@@ -61,8 +61,13 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 2. Using pliers open up the 3D printed EDF Holder and slide in the EDF to lock in place feeding the wires below
     - Feed wires into the bottom hole on the 3D printed EDF Holder 
 
-3. Feed the 3 wires that you created earlier with male and female 3.5 mm bullet connectors on them through the carbon 
-    fiber tube
+3. Feed the 3 wires that you created earlier with male 3.5 mm bullet connectors opposite of the end of the hole and female 
+    3.5 mm bullet connectors on the same side as the hole you drilled earlier through the carbon fiber tube
+
+4. Connect the 3 EDF female 3.5 mm bullet connectors with the 3 male 3.5 mm bullet connectors of the extension wire
+
+5. Slide the carbon fiber tube into the 3D printed EDF Holder tucking the wires nicely into the cut out
+
 
 
 ## **Hardware Assembly**
