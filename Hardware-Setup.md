@@ -83,4 +83,15 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 
 ### Step 5:  Insert the ESC into the 3D printed Back Mount 
     - 3.5 mm Bullet Connectors and XT60 connector stays sticking out the back
-    - Only 3 pin JSD connector feeds through hole to Arduino Shield
+    - Only 3 pin JSD connector feeds through hole to connect to Arduino Shield
+
+### Step 6: Connect the ESC 3 pin male JSD connector to the Arduino Shield 3 pin female connector  
+
+### Step 7: Line up the Carbon Fiber Drilled Hole with the hole on the Back Mount and insert screw to secure tube in place
+    - Make sure to not to tighten bolt too tight allow the carbon fiber tube to easily pivot up and down
+
+### Step 8: Connect the EDF extension wire 3.5 mm male bullet connectors to the ESC 3.5 mm female bullet connectors 
+    - If the EDF is spinning the wrong direction swap one of these wires with another
+
+### Congrats your done setting up the Hardware! 
+
