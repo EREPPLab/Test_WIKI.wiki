@@ -73,6 +73,8 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 
 ## **Hardware Assembly**
 
+__(add images for all steps )__
+
 ### Step 1:  Snap in place the Arduino into 3D printed Back Mount
 
 ### Step 2:  Snap in place the Ultrasonic sensor into 3D printed Front Mount
