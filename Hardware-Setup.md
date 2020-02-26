@@ -6,9 +6,10 @@ To build the GA Robot you'll need the following tools
 ## **Electronics**
 ### Arduino Shield 
 
-<a href="Images/Arduino_Shield_Assembled.JPG"><img  src="Images/Arduino_Shield_Assembled.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Arduino_Shield_Assembled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Arduino_Shield_Assembled.JPG" height="240"></a>
 &nbsp;
-<a href="Images/Arduino_Shield_Pin_Layout.JPG"><img  src="Images/Arduino_Shield_Pin_Layout.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Arduino_Shield_Pin_Layout.JPG" height="240"></a>
 
 ### Step 1 - Solder on connector pins to the Arduino Shield
 1. Left side of the Arduino Shield 
