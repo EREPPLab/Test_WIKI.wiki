@@ -53,11 +53,21 @@ __(add images of wires and which connectors)__
 ### Visit the 3D printing page below if you have not already 3D printed your parts 
 [3D Printing Page](https://github.com/EREPPLab/Test_WIKI/wiki/3d-printing)
 
-### 3D Print Assembly
-__(add images of 3d prints and how to insert EDF )__
-1. Simply slide the Front Mount in to the Back Mount 
+### Carbon Fiber Tube and EDF Assembly 
+__(add images of 3d prints, carbon fiber tube and how to insert EDF )__
+1. Use the 3D printed Tube Hole Guide to drill a hole in the carbon fiber tube using a 5/32 drill bit
+    - Push carbon fiber tube all the way into 3D printed Tube Hole Guide until you hit the wall and then drill hole  
 
-2. Using pliers open up the EDF Holder and slide in the EDF to lock in place feeding the wires below 
+2. Using pliers open up the 3D printed EDF Holder and slide in the EDF to lock in place feeding the wires below
+    - Feed wires into the bottom hole on the 3D printed EDF Holder 
+
+3. Feed the 3 wires that you created earlier with male and female 3.5 mm bullet connectors on them through the carbon 
+    fiber tube
 
 
 ## **Hardware Assembly**
+
+### Step 1 Snap in place the Arduino into 3D printed Back Mount
+
+### Step 2 Snap in place the Ultrasonic sensor into 3D printed Front Mount
+
