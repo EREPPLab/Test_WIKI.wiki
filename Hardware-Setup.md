@@ -23,11 +23,29 @@ To build the GA Robot you'll need the following tools
     - 3 Pin Female JSD connector facing outward of the Arduino Shield
 
 
-## Electrical Wires
+## Electrical 
+### Wires
+
+__(add images of wires and which connectors)__
+
 1. Create 1 wire composed of 4 internal wires with male 4 pin JSD connector on each end
 
 2. Create 3 separate wires that run the length of carbon fiber tube to connect from the EDF to the ESC.
     - Each wire has one end with female 3.5mm bullet connectors and the other end with male 3.5mm bullet connectors
+
+### Electronic Speed Controller (ESC)
+
+__(add images of wires and which connectors)__
+
+1. Solder on XT60 female connector to power cables on ESC
+
+2. Solder on 3 pin male JSD connector to ESC 5V power output
+
+### Ultrasonic Sensor
+
+__(add images of wires and which connectors)__
+
+1. Solder on 4 pin female JSD connector to ultrasonic sensor 
 
 
 ## **3D Prints**
