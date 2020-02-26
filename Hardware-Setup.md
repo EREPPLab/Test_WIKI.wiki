@@ -73,7 +73,14 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 
 ## **Hardware Assembly**
 
-### Step 1 Snap in place the Arduino into 3D printed Back Mount
+### Step 1:  Snap in place the Arduino into 3D printed Back Mount
 
-### Step 2 Snap in place the Ultrasonic sensor into 3D printed Front Mount
+### Step 2:  Snap in place the Ultrasonic sensor into 3D printed Front Mount
 
+### Step 3:  Slide the Front 3D printed Mount into the Back 3D printed Mount
+
+### Step 4:  Connect the 4 pin JSD connector wire from the ultrasonic sensor to Arduino shield 4 pin Female JSD connector
+
+### Step 5:  Insert the ESC into the 3D printed Back Mount 
+    - 3.5 mm Bullet Connectors and XT60 connector stays sticking out the back
+    - Only 3 pin JSD connector feeds through hole to Arduino Shield
