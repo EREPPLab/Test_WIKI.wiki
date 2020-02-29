@@ -1,2 +1,15 @@
 This page details the software setup instructions for creating GA Robot
 
+### Step 1 - Prerequisites
+- Download Python
+- Download and install pip 
+
+### Step 2 - Install requires Libraries
+- List of library and codes to install
+
+### Step 3 - Download GA software 
+link
+
+### Step 4 - Run a Simulation
+
+- Check out our examples to see database features and plotting and running a real trial.
