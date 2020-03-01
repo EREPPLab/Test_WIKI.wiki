@@ -12,7 +12,7 @@ https://realpython.com/installing-python/
 - List of library and codes to install
 <br>`python -m pip install -U matplotlib`
 
-*** Optional if you want to save your GA to a database
+- Optional if you want to save your GA to a database
 <br>`pip install mysql-connector-python`
 
 
