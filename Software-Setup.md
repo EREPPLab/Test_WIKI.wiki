@@ -8,7 +8,7 @@ https://realpython.com/installing-python/
 [https://www.w3schools.com/python/python_pip.asp](https://www.w3schools.com/python/python_pip.asp)
 
 
-### Step 2 - Install requires Libraries
+- ### Step 2 - Install requires Libraries
 - List of library and codes to install
 <br>`python -m pip install -U matplotlib`
 
