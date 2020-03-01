@@ -9,7 +9,7 @@ https://realpython.com/installing-python/
 
 
 - ### Step 2 - Install requires Libraries
-- List of library and codes to install
+- Matplotlib is used to plot GA training data
 <br>`python -m pip install -U matplotlib`
 
 - **Optional **if you want to save your GA to a database
