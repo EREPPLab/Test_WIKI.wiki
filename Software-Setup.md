@@ -11,7 +11,7 @@ This page details the software setup instructions for creating GA Robot
 
 
 *** Optional if you want to save your GA to a database
-<br><br>`pip install mysql-connector-python`
+<br>`pip install mysql-connector-python`
 
 
 
