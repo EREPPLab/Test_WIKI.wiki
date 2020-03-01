@@ -2,10 +2,18 @@ This page details the software setup instructions for creating GA Robot
 
 ### Step 1 - Prerequisites
 - Download Python
+
 - Download and install pip 
+
 
 ### Step 2 - Install requires Libraries
 - List of library and codes to install
+
+
+*** Optional if you want to save your GA to a database
+`pip install mysql-connector-python`
+
+
 
 ### Step 3 - Download GA software 
 link
