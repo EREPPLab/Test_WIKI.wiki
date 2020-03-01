@@ -1,9 +1,10 @@
 This page details the software setup instructions for creating GA Robot
 
 ### Step 1 - Prerequisites
-- Download Python
+- Download Python<br>
+https://realpython.com/installing-python/
 
-- Download and install pip 
+- Download and install pip <br>
 [https://www.w3schools.com/python/python_pip.asp](https://www.w3schools.com/python/python_pip.asp)
 
 
