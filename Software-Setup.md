@@ -10,7 +10,7 @@ https://realpython.com/installing-python/
 
 ### Step 2 - Install requires Libraries
 - List of library and codes to install
-
+<br>`python -m pip install -U matplotlib`
 
 *** Optional if you want to save your GA to a database
 <br>`pip install mysql-connector-python`
@@ -18,7 +18,7 @@ https://realpython.com/installing-python/
 
 
 ### Step 3 - Download GA software 
-link
+- [https://github.com/EREPPLab/Test_WIKI](https://github.com/EREPPLab/Test_WIKI)
 
 ### Step 4 - Run a Simulation
 
