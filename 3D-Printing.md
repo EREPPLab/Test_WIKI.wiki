@@ -1,4 +1,5 @@
 # 3D Printed Parts Required
+All the required 3D printed parts are located in one zipped file on the Thingverse linked below, download, unzip and import into your slicer software to 3D print
 <table>
 <thead>
 <tr>
