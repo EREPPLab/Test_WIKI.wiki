@@ -5,7 +5,8 @@
 <th><strong>3D Printed Part</strong></th>
 <th align="right"><strong>Quantity</strong></th>
 <th><strong>URL</strong></th>
-<th><strong>Notes</strong></th>
+<th><strong>Material</strong></th>
+<th><strong>Supports</strong></th>
 </tr>
 </thead>
 <tbody>
