@@ -88,6 +88,18 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 __(add images for all steps )__
 
 ### Step 1:  Snap in place the Arduino into 3D printed Back Mount
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Uninstalled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Uninstalled.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_part1_insert.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_part1_insert.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Installed.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Installed2.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Installed2.JPG" height="240"></a>
+
 
 ### Step 2:  Snap in place the Ultrasonic sensor into 3D printed Front Mount
 
