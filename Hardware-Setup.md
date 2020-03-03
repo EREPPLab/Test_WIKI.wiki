@@ -138,10 +138,10 @@ __(add images for all steps )__
 ### Step 6: Connect the ESC 3 pin male JSD connector to the Arduino Shield 3 pin female connector  
 
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC&Arduino_Installed.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC&Arduino_Installed" height="240"></a>
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC&Arduino_Installed.JPG" height="240"></a>
 
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_plugedin_Arduino.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_plugedin_Arduino" height="240"></a>
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_plugedin_Arduino.JPG" height="240"></a>
 
 
 ### Step 7: Line up the Carbon Fiber Drilled Hole with the hole on the Back Mount and insert screw to secure tube in place
