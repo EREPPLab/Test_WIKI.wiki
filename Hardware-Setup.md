@@ -26,7 +26,12 @@ To build the GA Robot you'll need the following tools
 
 ## Electrical 
 ### Wires
-
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Layout.JPG">
+<img  
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connectors.JPG">
+<img  
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wire_Female_Layout.JPG">
+<img  
 __(add images of wires and which connectors)__
 
 1. Create 1 wire composed of 4 internal wires with male 4 pin JSD connector on each end
