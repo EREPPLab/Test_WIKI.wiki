@@ -131,7 +131,7 @@ __(add images for all steps )__
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed.JPG" height="240"></a>
 
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Installed2.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed2" height="240"></a>
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed2.JPG" height="240"></a>
 
 
 
@@ -149,6 +149,18 @@ __(add images for all steps )__
 
 ### Step 8: Connect the EDF extension wire 3.5 mm male bullet connectors to the ESC 3.5 mm female bullet connectors 
     - If the EDF is spinning the wrong direction swap one of these wires with another
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_unconnected_Zoom.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_unconnected_Zoom.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_Connected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_Connected.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG" height="240"></a>
 
 ### Congrats your done setting up the Hardware! 
 
