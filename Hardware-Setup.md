@@ -29,8 +29,8 @@ To build the GA Robot you'll need the following tools
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Layout.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Layout.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connectors.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Male_Connectors.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connector.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Male_Connector.JPG" height="240"></a>
 
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wire_Female_Layout.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wire_Female_Layout.JPG" height="240"></a>
