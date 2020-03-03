@@ -103,13 +103,34 @@ __(add images for all steps )__
 
 ### Step 2:  Snap in place the Ultrasonic sensor into 3D printed Front Mount
 
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Mount_Ultrasonic_Outside.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Mount_Ultrasonic_Outside.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Mount_Ultrasonic_Inserted.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Mount_Ultrasonic_Inserted.JPG" height="240"></a>
+
+
 ### Step 3:  Slide the Front 3D printed Mount into the Back 3D printed Mount
 
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Frount_Back_Mounts_Unassembled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Frount_Back_Mounts_Unassembled.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Back_Mount_Wire_Connected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Back_Mount_Wire_Connected.JPG" height="240"></a>
+
 ### Step 4:  Connect the 4 pin JSD connector wire from the ultrasonic sensor to Arduino shield 4 pin Female JSD connector
+
 
 ### Step 5:  Insert the ESC into the 3D printed Back Mount 
     - 3.5 mm Bullet Connectors and XT60 connector stays sticking out the back
     - Only 3 pin JSD connector feeds through hole to connect to Arduino Shield
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Uninstalled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Uninstalled.JPG" height="240"></a>
+
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed.JPG" height="240"></a>
+
+
 
 ### Step 6: Connect the ESC 3 pin male JSD connector to the Arduino Shield 3 pin female connector  
 
