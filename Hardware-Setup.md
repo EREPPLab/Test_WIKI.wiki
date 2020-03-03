@@ -153,8 +153,8 @@ __(add images for all steps )__
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_unconnected_Zoom.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_unconnected_Zoom.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_Unconnected_Zoom.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_Unconnected_Zoom.JPG" height="240"></a>
 
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_Connected.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_Connected.JPG" height="240"></a>
