@@ -154,7 +154,6 @@ If you don't have a 3D printer on hand, and are not interested in purchasing one
 </thead>
 <tbody>
 <tr>
-<td></td>
 <td><a href="https://www.3dhubs.com/manufacture/">3DHubs</a></td>
 <td>$156.06</td>
 </tr>
