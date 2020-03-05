@@ -125,6 +125,9 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 </tr>
 </table>
 
+<div class="text-purple">
+  This text is purple, <a href="#" class="text-inherit">including the link</a>
+</div>
 
 ## Printing and slicing configuration
 - STL unit: mm
