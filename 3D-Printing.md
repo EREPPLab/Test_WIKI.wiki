@@ -139,3 +139,9 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 ![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/EDF_hole_cura.PNG)
 - Slice configuration (Cura)  
 ![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/EDF_hole_cura_settings.PNG)
+
+## Method 2 - Use a printing service
+If you don't have a 3D printer on hand, and are not interested in purchasing one, there are external services that can print the chassis for you. Below are some quotes from popular 3D printing services
+
+> Please note, we have not tested these services yet ourselves, so please proceed with caution. If you find a print service that worked well for you, we'd love to hear! Please let us know by creating an issue on GitHub 
+
