@@ -145,3 +145,17 @@ If you don't have a 3D printer on hand, and are not interested in purchasing one
 
 > Please note, we have not tested these services yet ourselves, so please proceed with caution. If you find a print service that worked well for you, we'd love to hear! Please let us know by creating an issue on GitHub 
 
+<table>
+<thead>
+<tr>
+<th><strong>Service</strong></th>
+<th><strong>Cost</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td><a href="https://www.3dhubs.com/manufacture/">3DHubs</a></td>
+<td>$156.06</td>
+</tr>
+<
