@@ -105,8 +105,19 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 <td>Black</td>
 </tr>
 <tr>
-<td>Prusa I3 MK3s </td>
-<td>$800</td>
+<td>HatchBox</td>
+<td>1.75mm</td>
+<td>PLA</td>
+<td>White</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td>White, Looks nice</td>
+</tr>
+<tr>
+<td>HatchBox</td>
+<td>1.75mm</td>
+<td>PLA</td>
+<td>White</td>
+<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td>White, Looks nice</td>
 </tr>
 
