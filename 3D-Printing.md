@@ -58,6 +58,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 
 
 ## Tested Printers 
+We've tested that the following printers are able to print GA Robot successfully.
 
 <table>
 <thead>
