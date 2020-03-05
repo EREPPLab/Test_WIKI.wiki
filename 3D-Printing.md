@@ -30,7 +30,6 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td>PLA</td>
 <td>None</td>
 <td>10-12 hours</td>
-<td></td>
 </tr>
 <tr>
 <td>GA Front Back Stand</td>
@@ -39,7 +38,6 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td>PLA</td>
 <td>None</td>
 <td>10-12 hours</td>
-<td></td>
 </tr>
 <tr>
 <td>EDF Holder</td>
@@ -48,7 +46,6 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td>PLA</td>
 <td>None</td>
 <td>6-8 hours</td>
-<td></td>
 </tr>
 <tr>
 <td>Hole Guide</td>
@@ -57,7 +54,6 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td>PLA</td>
 <td>None</td>
 <td>4-6 hours</td>
-<td></td>
 </tr>
 
 
