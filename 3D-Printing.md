@@ -1,4 +1,12 @@
 # 3D Printed Parts Required
+
+This page has useful information related to printing the Required GA Robot using a 3D printer. There are two method for printing your GA Robot
+
+- Print by yourself 
+- Use a printing service 
+
+# Method 1 - Print by yourself
+
 All the required 3D printed parts are located in one zipped file on the Thingverse linked below, download, unzip and import into your slicer software to 3D print
 <table>
 <thead>
