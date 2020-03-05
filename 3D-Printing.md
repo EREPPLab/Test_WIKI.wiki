@@ -129,6 +129,7 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 ## Printing and slicing configuration
 - STL unit: mm
 ### Front and Back Mount 
+>  **Important: Turn ON supports generated only from build plate** 
 - Slicer Orientation 
 ![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_cura.PNG)
 - Slice configuration (Cura)  
