@@ -72,8 +72,8 @@ We've tested that the following printers are able to print GA Robot successfully
 <tbody>
 <tr>
 <td>Creality Ender 3</td>
-<td>$250</td>
-<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td>$230</td>
+<td><a href="https://www.amazon.com/Creality-Economic-Printing-Function-220x220x250MM/dp/B07CGMN3XF/ref=sr_1_7?keywords=creality+ender+3&qid=1583450123&sr=8-7">Amazon</a></td>
 </tr>
 <tr>
 <td>Prusa I3 MK3s </td>
