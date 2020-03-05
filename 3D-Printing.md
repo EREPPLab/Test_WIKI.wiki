@@ -78,7 +78,7 @@ We've tested that the following printers are able to print GA Robot successfully
 <tr>
 <td>Prusa I3 MK3s </td>
 <td>$800</td>
-<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td><a href="https://shop.prusa3d.com/en/3d-printers/180-original-prusa-i3-mk3-kit.html#">Prusa</a></td>
 </tr>
 </table>
 
