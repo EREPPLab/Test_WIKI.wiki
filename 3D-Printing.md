@@ -145,6 +145,8 @@ If you don't have a 3D printer on hand, and are not interested in purchasing one
 
 > Please note, we have not tested these services yet ourselves, so please proceed with caution. If you find a print service that worked well for you, we'd love to hear! Please let us know by creating an issue on GitHub 
 
+- Download the STL files from [https://www.thingiverse.com/thing:4168993](Thingverse) and upload to 3D printing service website to order
+
 <table>
 <thead>
 <tr>
