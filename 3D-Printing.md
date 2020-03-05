@@ -78,13 +78,11 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td align="right">1</td>
 <td>$250</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
-<td></td>
 </tr>
 <tr>
 <td>Prusa I3 MK3s </td>
 <td align="right">1</td>
 <td>$800</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
-<td></td>
 </tr>
 
