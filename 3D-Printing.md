@@ -80,3 +80,33 @@ We've tested that the following printers are able to print GA Robot successfully
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 </tr>
 
+## Tested Filaments 
+
+Based on our experience, we recommend using PLA filament when printing the GA Robot. Below is a collection of filaments that we have tested with the Prusa I3 MK3s and Creality Ender 3 printers. 
+
+<table>
+<thead>
+<tr>
+<th><strong>Brand</strong></th>
+<th><strong>Thickness</strong></th>
+<th><strong>Material</strong></th>
+<th><strong>Color</strong></th>
+<th><strong>URL</strong></th>
+<th><strong>Notes</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AmazonBasics</td>
+<td>1.75mm</td>
+<td>PLA</td>
+<td>Black</td>
+<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td>Black</td>
+</tr>
+<tr>
+<td>Prusa I3 MK3s </td>
+<td>$800</td>
+<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+</tr>
+
