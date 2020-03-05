@@ -16,6 +16,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <th><strong>URL</strong></th>
 <th><strong>Material</strong></th>
 <th><strong>Supports</strong></th>
+<th><strong>Notes</strong></th>
 </tr>
 </thead>
 <tbody>
@@ -25,6 +26,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>PLA</td>
 <td>None</td>
+<td>Print Time: 10-12 hours</td>
 <td></td>
 </tr>
 <tr>
@@ -33,6 +35,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>PLA</td>
 <td>None</td>
+<td>Print Time: 10-12 hours</td>
 <td></td>
 </tr>
 <tr>
@@ -41,6 +44,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>PLA</td>
 <td>None</td>
+<td>Print Time: 6-8 hours</td>
 <td></td>
 </tr>
 <tr>
@@ -49,6 +53,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>PLA</td>
 <td>None</td>
+<td>Print Time: 4-6 hours</td>
 <td></td>
 </tr>
 
