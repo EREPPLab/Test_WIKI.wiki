@@ -55,6 +55,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td>None</td>
 <td>4-6 hours</td>
 </tr>
+</table>
 
 
 ## Tested Printers 
@@ -79,6 +80,8 @@ We've tested that the following printers are able to print GA Robot successfully
 <td>$800</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 </tr>
+</table>
+
 
 ## Tested Filaments 
 
@@ -120,6 +123,8 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>Grey, Looks very nice</td>
 </tr>
+</table>
+
 
 ## Printing and slicing configuration
 - STL unit: mm
