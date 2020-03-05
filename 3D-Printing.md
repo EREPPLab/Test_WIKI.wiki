@@ -113,11 +113,11 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 <td>White, Looks nice</td>
 </tr>
 <tr>
-<td>HatchBox</td>
+<td>Overture</td>
 <td>1.75mm</td>
 <td>PLA</td>
-<td>White</td>
+<td>Grey</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
-<td>White, Looks nice</td>
+<td>Grey, Looks very nice</td>
 </tr>
 
