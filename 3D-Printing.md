@@ -60,3 +60,31 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td></td>
 </tr>
 
+
+## Tested Printers 
+
+<table>
+<thead>
+<tr>
+<th><strong>Model</strong></th>
+<th align="right"><strong>Quantity</strong></th>
+<th><strong>Cost</strong></th>
+<th><strong>URL</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Creality Ender 3</td>
+<td align="right">1</td>
+<td>$250</td>
+<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td></td>
+</tr>
+<tr>
+<td>Prusa I3 MK3s </td>
+<td align="right">1</td>
+<td>$800</td>
+<td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
+<td></td>
+</tr>
+
