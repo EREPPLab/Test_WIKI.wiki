@@ -121,3 +121,7 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 <td>Grey, Looks very nice</td>
 </tr>
 
+## Printing and slicing configuration
+
+- STL unit: mm
+- Print orientation 
