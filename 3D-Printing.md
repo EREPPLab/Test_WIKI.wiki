@@ -122,10 +122,15 @@ Based on our experience, we recommend using PLA filament when printing the GA Ro
 </tr>
 
 ## Printing and slicing configuration
-
 - STL unit: mm
-- Front and Back mount orientation 
+### Front and Back Mount 
+- Slicer Orientation 
 ![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_cura.PNG)
-- EDF Mount and Hole Guide Orientation
+-Slice configuration (Cura)
+![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_cura_settings_top.PNG)
+![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_cura_settings_bottom.PNG)
+### EDF Mount and Hole Guide 
+- Orientation
 ![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/EDF_hole_cura.PNG)
 -Slice configuration (Cura)
+![](https://github.com/EREPPLab/Test_WIKI/blob/master/Images/EDF_hole_cura_settings.PNG)
