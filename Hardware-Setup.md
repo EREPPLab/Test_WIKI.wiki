@@ -26,16 +26,16 @@ To build the GA Robot you'll need the following tools
 
 ## Electrical 
 ### Wires
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Layout.JPG">
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Layou.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Layout.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connector.JPG">
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connecto.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Male_Connector.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wire_Female_Layout.JPG">
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wire_Female_Layou.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wire_Female_Layout.JPG" height="240"></a>
  
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_&_Wires.JPG">
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_&_Wire.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_&_Wires.JPG" height="240"></a>
 
 __(add images of wires and which connectors)__
