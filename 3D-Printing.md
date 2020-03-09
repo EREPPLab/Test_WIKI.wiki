@@ -28,7 +28,7 @@ All the required 3D printed parts are located in one zipped file on the Thingver
 <td align="right">1</td>
 <td><a href="https://www.thingiverse.com/thing:4168993">Thingiverse</a></td>
 <td>PLA</td>
-<td>None</td>
+<td>Yes: From Build plate only</td>
 <td>10-12 hours</td>
 </tr>
 <tr>
