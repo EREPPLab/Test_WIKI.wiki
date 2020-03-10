@@ -1,0 +1,7 @@
+  * [Home](https://github.com/EREPPLab/Test_WIKI/wiki)
+  * [Software Setup](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Hardware Setup](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+    * [Hardware Setup - Affordable](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Hardware Setup - Quality](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Examples](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Hello GA World Robot](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
