@@ -1,4 +1,4 @@
-This page details the hardware setup instructions for creating GA Robot
+This page details the hardware setup instructions for creating the quality GA Robot
 
 ## Tools Needed
 To build the GA Robot you'll need the following tools
