@@ -49,7 +49,7 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td align="right">1</td>
 <td align="right">$6.98</td>
 <td>
-<a href="https://www.amazon.com/Hobbypark-Female-Connectors-Battery-Electric/dp/B071G173ZW/">Amazon</a>
+<a href="https://www.amazon.com/gp/product/B071G173ZW/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B071G173ZW&linkCode=as2&tag=erepplab-20&linkId=208122f83588cbc2741e1d29184244ff">Amazon</a>
 </td>
 <td></td>
 </tr>
