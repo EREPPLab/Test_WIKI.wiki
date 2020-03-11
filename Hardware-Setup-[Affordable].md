@@ -24,6 +24,8 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 
 3. Feed the 3 wires that you created earlier through the carbon fiber tube
     - Solder each wire to it corresponding colored wire coming out of the EDF
+    - If the EDF is spinning the wrong direction swap one of these wires with another
+
 
 4. Slide the carbon fiber tube into the 3D printed EDF Holder tucking the wires nicely into the cut out
 
@@ -46,21 +48,24 @@ __(add images for all steps )__
 ### Step 4:  Solder each individual wire from the ultrasonic sensor to Arduino shield 
     - Add each pad description
     - Add each pad description
+    - Add each pad description
+    - Add each pad description
 
 
 ### Step 5:  Insert the ESC into the 3D printed Back Mount 
-    - 3.5 mm Bullet Connectors and XT60 connector stays sticking out the back
-    - Only 3 pin JSD connector feeds through hole to connect to Arduino Shield
+    - 3 phase wires and power wires stays sticking out the back
+    - Only small 3 wire feeds 5V output feeds through hole to connect to Arduino Shield
 
 
-### Step 6: Connect the ESC 3 pin male JSD connector to the Arduino Shield 3 pin female connector  
+### Step 6: Strip and solder the ESC 3 wires to the Arduino Shield power in
+    - Add each pad description
+    - Add each pad description
+    - Add each pad description  
 
 
 ### Step 7: Line up the Carbon Fiber Drilled Hole with the hole on the Back Mount and insert screw to secure tube in place
     - Make sure to not to tighten bolt too tight allow the carbon fiber tube to easily pivot up and down
-
-### Step 8: Connect the EDF extension wire 3.5 mm male bullet connectors to the ESC 3.5 mm female bullet connectors 
-    - If the EDF is spinning the wrong direction swap one of these wires with another
+ 
 
 
 
