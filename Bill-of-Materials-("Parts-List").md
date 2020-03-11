@@ -18,7 +18,7 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td>50mm Ducted Fan with ESC</td>
 <td align="right">1</td>
 <td align="right">$49.27</td>
-<td><a href="https://www.amazon.com/gp/product/B073VK9TRG/">Amazon</a></td>
+<td><a href="https://www.amazon.com/gp/product/B073VK9TRG/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B073VK9TRG&linkCode=as2&tag=erepplab-20&linkId=f6ff2665172bd4afd3601212a66b8378">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
