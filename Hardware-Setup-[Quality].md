@@ -77,8 +77,8 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 <a href="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Alignment_Tool_Uninstalled.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Alignment_Tool_Uninstalled.JPG" height="240"></a>
 
-<a href="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Hole_Alignment_Tool_Installed.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Hole_Alignment_Tool_Installed.JPG" height="240"></a>
+<a href="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Hole_Alignment_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Hole_Alignment_Installed.JPG" height="240"></a>
 
 1. Use the 3D printed Tube Hole Guide to drill a hole in the carbon fiber tube using a 5/32 drill bit
     - Push carbon fiber tube all the way into 3D printed Tube Hole Guide until you hit the wall and then drill hole  
