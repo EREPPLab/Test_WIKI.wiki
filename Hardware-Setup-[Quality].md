@@ -51,13 +51,14 @@ __(add images of wires and which connectors)__
 
 1. Solder on XT60 female connector to power cables on ESC
 
-2. Solder on 3 pin male JSD connector to ESC 5V power output
+2. Add on 3 pin male JSD connector to ESC 5V power output
 
 ### Ultrasonic Sensor
 
 __(add images of wires and which connectors)__
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_&_Ultrasonic_Wire_Layout_Zoom.JPG" height="240"></a>
 
-1. Solder on 4 pin female JSD connector to ultrasonic sensor 
+1. Ad 4 pin female JSD connector to ultrasonic sensor 
 
 
 ## **3D Prints**
