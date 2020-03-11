@@ -51,8 +51,8 @@ __(add images of wires and which connectors)__
 ### Electronic Speed Controller (ESC)
 
 __(add images of wires and which connectors)__
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC_Uninstalled_XT60.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Uninstalled_XT60.JPG" height="240"></a>
+<a href="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Uninstalled_XT60.jpg">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Uninstalled_XT60.jpg" height="240"></a>
 
 
 1. Solder on XT60 female connector to power cables on ESC
