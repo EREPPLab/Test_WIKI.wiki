@@ -25,7 +25,7 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td>Arduino Uno</td>
 <td align="right">1</td>
 <td align="right">$10.99</td>
-<td><a href="https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/">Amazon</a></td>
+<td><a href="https://www.amazon.com/gp/product/B01EWOE0UU/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B01EWOE0UU&linkCode=as2&tag=erepplab-20&linkId=594e7747a1d8c9bfae97e84852fb1bc5">Amazon</a></td>
 <td></td>
 </tr>
 <tr>
