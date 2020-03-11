@@ -26,6 +26,15 @@ To build the GA Robot you'll need the following tools
 
 ## Electrical 
 ### Wires
+
+__(add images of wires and which connectors)__
+
+1. Create 1 wire composed of 4 internal wires with male 4 pin JSD connector on each end
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_&_Ultrasonic_Wire_Layout_Zoom.JPG" height="240"></a>
+
+
+2. Create 3 separate wires that run the length of carbon fiber tube to connect from the EDF to the ESC.
+    - Each wire has one end with female 3.5mm bullet connectors and the other end with male 3.5mm bullet connectors
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_Wires_Layout.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Wires_Layout.JPG" height="240"></a>
 
@@ -38,12 +47,6 @@ To build the GA Robot you'll need the following tools
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_&_Wires.JPG">
 <img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_&_Wires.JPG" height="240"></a>
 
-__(add images of wires and which connectors)__
-
-1. Create 1 wire composed of 4 internal wires with male 4 pin JSD connector on each end
-
-2. Create 3 separate wires that run the length of carbon fiber tube to connect from the EDF to the ESC.
-    - Each wire has one end with female 3.5mm bullet connectors and the other end with male 3.5mm bullet connectors
 
 ### Electronic Speed Controller (ESC)
 
@@ -56,7 +59,6 @@ __(add images of wires and which connectors)__
 ### Ultrasonic Sensor
 
 __(add images of wires and which connectors)__
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_&_Ultrasonic_Wire_Layout_Zoom.JPG" height="240"></a>
 
 1. Add 4 pin female JSD connector to ultrasonic sensor 
 
