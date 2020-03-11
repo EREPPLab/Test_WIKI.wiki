@@ -40,7 +40,7 @@ Some of the parts are 3D printed. We provide the STL files needed to print these
 <td align="right">1</td>
 <td align="right">$19.95</td>
 <td>
-<a href="https://www.amazon.com/Copper-Aluminum-Automotive-Primary-Remote/dp/B01NCSJZWM/">Amazon</a>
+<a href="https://www.amazon.com/gp/product/B01NCSJZWM/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B01NCSJZWM&linkCode=as2&tag=erepplab-20&linkId=b0b195b6b57739fb2e0729b0fd46188d">Amazon</a>
 </td>
 <td>16 Gauge is required for motor cables</td>
 </tr>
