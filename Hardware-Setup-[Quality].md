@@ -58,7 +58,7 @@ __(add images of wires and which connectors)__
 __(add images of wires and which connectors)__
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_&_Ultrasonic_Wire_Layout_Zoom.JPG" height="240"></a>
 
-1. Ad 4 pin female JSD connector to ultrasonic sensor 
+1. Add 4 pin female JSD connector to ultrasonic sensor 
 
 
 ## **3D Prints**
