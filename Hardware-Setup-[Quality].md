@@ -6,10 +6,10 @@ To build the GA Robot you'll need the following tools
 ## **Electronics**
 ### Arduino Shield 
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Arduino_Shield_Assembled.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Arduino_Shield_Assembled.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Assembled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Assembled.JPG" height="240"></a>
 &nbsp;
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Arduino_Shield_Pin_Layout.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Pin_Layout.JPG" height="240"></a>
 
 ### Step 1 - Solder on connector pins to the Arduino Shield
 1. Left side of the Arduino Shield 
@@ -26,17 +26,17 @@ To build the GA Robot you'll need the following tools
 
 ## Electrical 
 ### Wires
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Layout.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Layout.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_Wires_Layout.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Wires_Layout.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wires_Male_Connector.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wires_Male_Connector.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_Wires_Male_Connector.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Wires_Male_Connector.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_Wire_Female_Layout.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_Wire_Female_Layout.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_Wire_Female_Layout.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_Wire_Female_Layout.JPG" height="240"></a>
  
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Tube_&_Wires.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Tube_&_Wires.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Tube_&_Wires.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Tube_&_Wires.JPG" height="240"></a>
 
 __(add images of wires and which connectors)__
 
@@ -88,35 +88,35 @@ __(add images of 3d prints, carbon fiber tube and how to insert EDF )__
 __(add images for all steps )__
 
 ### Step 1:  Snap in place the Arduino into 3D printed Back Mount
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Uninstalled.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Uninstalled.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_Arduino_Uninstalled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_Arduino_Uninstalled.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_part1_insert.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_part1_insert.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_Arduino_part1_insert.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_Arduino_part1_insert.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Installed.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Installed.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_Arduino_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_Arduino_Installed.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_Arduino_Installed2.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_Arduino_Installed2.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_Arduino_Installed2.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_Arduino_Installed2.JPG" height="240"></a>
 
 
 ### Step 2:  Snap in place the Ultrasonic sensor into 3D printed Front Mount
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Mount_Ultrasonic_Outside.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Mount_Ultrasonic_Outside.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Front_Mount_Ultrasonic_Outside.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Front_Mount_Ultrasonic_Outside.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Mount_Ultrasonic_Inserted.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Mount_Ultrasonic_Inserted.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Front_Mount_Ultrasonic_Inserted.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Front_Mount_Ultrasonic_Inserted.JPG" height="240"></a>
 
 
 ### Step 3:  Slide the Front 3D printed Mount into the Back 3D printed Mount
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Frount_Back_Mounts_Unassembled.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Frount_Back_Mounts_Unassembled.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Frount_Back_Mounts_Unassembled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Frount_Back_Mounts_Unassembled.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Front_Back_Mount_Wire_Connected.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Front_Back_Mount_Wire_Connected.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Front_Back_Mount_Wire_Connected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Front_Back_Mount_Wire_Connected.JPG" height="240"></a>
 
 ### Step 4:  Connect the 4 pin JSD connector wire from the ultrasonic sensor to Arduino shield 4 pin Female JSD connector
 
@@ -124,24 +124,24 @@ __(add images for all steps )__
 ### Step 5:  Insert the ESC into the 3D printed Back Mount 
     - 3.5 mm Bullet Connectors and XT60 connector stays sticking out the back
     - Only 3 pin JSD connector feeds through hole to connect to Arduino Shield
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Uninstalled.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Uninstalled.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC_Uninstalled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Uninstalled.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Installed.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Installed.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_Installed2.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_Installed2.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC_Installed2.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_Installed2.JPG" height="240"></a>
 
 
 
 ### Step 6: Connect the ESC 3 pin male JSD connector to the Arduino Shield 3 pin female connector  
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC&Arduino_Installed.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC&Arduino_Installed.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC&Arduino_Installed.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC&Arduino_Installed.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Back_Mount_ESC_plugedin_Arduino.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Back_Mount_ESC_plugedin_Arduino.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Back_Mount_ESC_plugedin_Arduino.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Back_Mount_ESC_plugedin_Arduino.JPG" height="240"></a>
 
 
 ### Step 7: Line up the Carbon Fiber Drilled Hole with the hole on the Back Mount and insert screw to secure tube in place
@@ -150,17 +150,17 @@ __(add images for all steps )__
 ### Step 8: Connect the EDF extension wire 3.5 mm male bullet connectors to the ESC 3.5 mm female bullet connectors 
     - If the EDF is spinning the wrong direction swap one of these wires with another
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_Tube_ESC_wires_unconnected.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Mount_&_Tube_ESC_wires_unconnected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Mount_&_Tube_ESC_wires_unconnected.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_UnConnected_Zoom.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_UnConnected_Zoom.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Mount_&_ESC_Wires_UnConnected_Zoom.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Mount_&_ESC_Wires_UnConnected_Zoom.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_Connected.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_Connected.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Mount_&_ESC_Wires_Connected.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Mount_&_ESC_Wires_Connected.JPG" height="240"></a>
 
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/master/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/master/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG" height="240"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Mount_&_ESC_Wires_Connected_Zoom.JPG" height="240"></a>
 
 ### Congrats your done setting up the Hardware! 
 
