@@ -22,4 +22,5 @@ https://realpython.com/installing-python/
 
 ### Step 4 - Run a Simulation
 
-- Check out our examples to see database features and plotting and running a real trial.
+- Check out our sample Hello GA world example to get started.
+- [https://github.com/EREPPLab/Test_WIKI/wiki/Hello-GA-World-Example)
