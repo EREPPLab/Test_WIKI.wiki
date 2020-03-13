@@ -19,10 +19,10 @@ https://realpython.com/installing-python/
 
 - This will out put the chromosomes as they ran and a plot of the overall run.<br>
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_chromosome.png">
-<img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_chromosome.png" height="330"></a>
+<img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_chromosome.png" height="500"></a>
 &nbsp;
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_graph.png">
-<img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_graph.png" height="330"></a>
+<img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_graph.png" height="500"></a>
 
 
 ### These are simple settings to change to adjust basic GA features.
