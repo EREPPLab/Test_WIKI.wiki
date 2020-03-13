@@ -19,9 +19,9 @@ https://realpython.com/installing-python/
 
 - This will out put the chromosomes as they ran and a plot of the overall run.<br>
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Assembled.JPG">
-<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Assembled.JPG" height="360"></a>
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Assembled.JPG" height="320"></a>
 &nbsp;
-<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Pin_Layout.JPG" height="360"></a>
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Pin_Layout.JPG" height="320"></a>
 
 
 
