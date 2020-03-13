@@ -20,6 +20,7 @@ https://realpython.com/installing-python/
 - These are simple settings to change to adjust basic GA settings.
 
 ### A TRIAL is one full iteration of the GA algorithm. 
+How many times your want to run the whole GA program. (Good for showing it always finds a solution)
 `Number_of_trials = 1`
 
 Population Size / Chromosome Length. <br>
