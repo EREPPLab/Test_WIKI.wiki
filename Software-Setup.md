@@ -22,5 +22,5 @@ https://realpython.com/installing-python/
 
 ### Step 4 - Run a Simulation
 
-- Check out our sample Hello GA world example to get started.
+- Check out our sample Hello GA world example to get started.<br>
 [https://github.com/EREPPLab/Test_WIKI/wiki/Hello-GA-World-Example](https://github.com/EREPPLab/Test_WIKI/wiki/Hello-GA-World-Example)
