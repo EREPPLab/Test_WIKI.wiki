@@ -18,7 +18,12 @@ https://realpython.com/installing-python/
 - Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
 - This will out put the chromosomes as they ran and a plot of the overall run.<br>
-"PICTURES HERE"
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Assembled.JPG">
+<img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Assembled.JPG" height="360"></a>
+&nbsp;
+<a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Arduino_Shield_Pin_Layout.JPG"><img  src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Arduino_Shield_Pin_Layout.JPG" height="360"></a>
+
+
 
 ### These are simple settings to change to adjust basic GA features.
 
