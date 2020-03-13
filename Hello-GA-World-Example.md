@@ -15,22 +15,22 @@ https://realpython.com/installing-python/
 
 ### Step 4 - Run a Simulation
 
-- Open MainTest.py and hit run. Preset setting have already been entered but can always be changed.
+- Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
+- These are simple settings to change to adjust basic GA settings.
 
+A TRIAL is one full iteration of the GA algorithm. <br>
+`Number_of_trials = 1`
 
-> # A TRIAL is one full iteration of the GA algorithm
-> Number_of_trials = 1
+Population Size / Chromosome Length. <br>
+`Population_size = 10`
 
-# Send the robot name to the database
-# Robot_UID = Database.Get_Robot_UID("Simulation")
+Change how long you want the chromosome to be. <br>
+`Chromosome_length = 10`
 
-# Population Size / Chromosome Length
-Population_size = 10
-Chromosome_length = 10
-# Total number of Generations
-Total_generations = 100
+Total number of Generations. <br>
+`Total_generations = 100`
 
-# Mutation rate (Small numbers)
-Mutation_rate = 0.03
+Mutation rate (Small numbers). <br>
+`Mutation_rate = 0.03`
 
