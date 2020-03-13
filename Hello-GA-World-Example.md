@@ -17,7 +17,9 @@ https://realpython.com/installing-python/
 
 - Open MainTest.py and hit run. Preset setting have already been entered but can always be changed.
 
-`# A TRIAL is one full iteration of the GA algorithm
+
+`
+# A TRIAL is one full iteration of the GA algorithm
 Number_of_trials = 1
 
 # Send the robot name to the database
@@ -30,4 +32,5 @@ Chromosome_length = 10
 Total_generations = 100
 
 # Mutation rate (Small numbers)
-Mutation_rate = 0.03`
+Mutation_rate = 0.03
+`
