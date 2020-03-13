@@ -17,7 +17,7 @@ https://realpython.com/installing-python/
 
 - Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
-### These are simple settings to change to adjust basic GA settings.
+### These are simple settings to change to adjust basic GA features.
 
 A TRIAL is one full iteration of the GA algorithm. <br>
 How many times your want to run the whole GA program. (Good for showing it always finds a solution)
