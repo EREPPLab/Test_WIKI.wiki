@@ -1,5 +1,6 @@
 ### Step 1 - Prerequisites
-- Follow the software setup guide
+- Follow the software setup guide<br>
+![https://github.com/EREPPLab/Test_WIKI/wiki/Software-Setup](https://github.com/EREPPLab/Test_WIKI/wiki/Software-Setup)
 
 
 ### Step 2 - Run a Simulation
