@@ -1,19 +1,8 @@
 ### Step 1 - Prerequisites
-- Download Python<br>
-https://realpython.com/installing-python/
-
-- Download and install pip <br>
-[https://www.w3schools.com/python/python_pip.asp](https://www.w3schools.com/python/python_pip.asp)
+- Follow the software setup guide
 
 
-### Step 2 - Install requires Libraries
-- Matplotlib is used to plot GA training data
-<br>`python -m pip install -U matplotlib`
-
-### Step 3 - Download GA software 
-- [https://github.com/EREPPLab/Test_WIKI](https://github.com/EREPPLab/Test_WIKI)
-
-### Step 4 - Run a Simulation
+### Step 2 - Run a Simulation
 
 - Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
