@@ -18,9 +18,9 @@ https://realpython.com/installing-python/
 - Open MainTest.py and hit run. Preset setting have already been entered but can always be changed.
 
 
-`
-# A TRIAL is one full iteration of the GA algorithm
-Number_of_trials = 1
+
+> # A TRIAL is one full iteration of the GA algorithm
+> Number_of_trials = 1
 
 # Send the robot name to the database
 # Robot_UID = Database.Get_Robot_UID("Simulation")
@@ -33,4 +33,4 @@ Total_generations = 100
 
 # Mutation rate (Small numbers)
 Mutation_rate = 0.03
-`
+
