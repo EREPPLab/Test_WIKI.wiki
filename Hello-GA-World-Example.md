@@ -20,7 +20,7 @@ https://realpython.com/installing-python/
 - This will output the chromosome data as it runs.<br>
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_chromosome.png">
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_chromosome.png" height="500"></a>
-&nbsp;
+<br>
 - It will also plot out the overall run data
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_graph.png">
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_graph.png" height="500"></a>
