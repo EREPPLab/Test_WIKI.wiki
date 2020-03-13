@@ -17,7 +17,8 @@ https://realpython.com/installing-python/
 
 - Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
-- The out put should be
+- This will out put the chromosomes as they ran and a plot of the overall run.<br>
+"PICTURES HERE"
 
 ### These are simple settings to change to adjust basic GA features.
 
