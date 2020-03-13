@@ -17,10 +17,11 @@ https://realpython.com/installing-python/
 
 - Open MainTest.py and hit run. Preset settings have already been entered but can always be changed.
 
-- This will out put the chromosomes as they ran and a plot of the overall run.<br>
+- This will output the chromosome data as it runs.<br>
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_chromosome.png">
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_chromosome.png" height="500"></a>
 &nbsp;
+- It will also plot out the overall run data
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_graph.png">
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_graph.png" height="500"></a>
 
