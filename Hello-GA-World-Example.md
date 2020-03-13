@@ -22,7 +22,7 @@ https://realpython.com/installing-python/
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_chromosome.png" height="500"></a>
 <br>
 <br>
-- It will also plot out the overall run data<br>
+- It will also plot the overall sum of fitness of each generations run data.<br>
 <a href="https://raw.githubusercontent.com/EREPPLab/Test_WIKI/media/Images/Output_graph.png">
 <img src="https://github.com/EREPPLab/Test_WIKI/blob/media/Images/Output_graph.png" height="500"></a>
 
