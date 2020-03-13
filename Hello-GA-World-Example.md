@@ -6,7 +6,7 @@ https://realpython.com/installing-python/
 [https://www.w3schools.com/python/python_pip.asp](https://www.w3schools.com/python/python_pip.asp)
 
 
-- ### Step 2 - Install requires Libraries
+### Step 2 - Install requires Libraries
 - Matplotlib is used to plot GA training data
 <br>`python -m pip install -U matplotlib`
 
