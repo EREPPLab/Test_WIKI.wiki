@@ -1,24 +1,24 @@
 Welcome to the Genetic Algorithm Robot! Here you can find everything you need to get up and running with GA Robot.
 
-If you run into any issues, [please let us know!](https://github.com/EREPPLab/Test_WIKI/issues)
+If you run into any issues, [please let us know!](https://github.com/danielwilczak101/EasyGA/issues)
 
 ### Getting started
 
-We recommend following the Getting Started with Genetic Algorithm Robot before moving on to editing the project code. This will make sure you are familiar with the Genetic Algorithm Robot and standard operation.
+We recommend following the Getting Started with EasyGA before moving on to editing the project code. This will make sure you are familiar with the EasyGA standard functions and layout.
 
 Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
 
-1. Get parts from the [Bill of Materials](https://github.com/EREPPLab/Test_WIKI/wiki/Bill-of-Materials-(%22Parts-List%22))
-2. Follow the [Hardware Setup](https://github.com/EREPPLab/Test_WIKI/wiki/Hardware-Setup)
-3. Follow the [Software Setup](https://github.com/EREPPLab/Test_WIKI/wiki/Software-Setup)
-4. Run through the [Examples](https://github.com/EREPPLab/Test_WIKI/wiki/Examples)
+1. Get started guide from the [Getting Started Guide](#)
+2. How to add your own functions to change EasyGA [Change EasyGA](#)
+3. Examples [Eaxamples](#)
+4. Sharing your software as a Package [Share EasyGA](#)
 
 ### Getting involved
 
-Ask a question, make a suggestion, share a project...
+If you think you've created a good feature to add to the standard EasyGA library. Thats great! We have a development thread.
 
-* Create an issue
-* Share your project on the forum
+* Develop your function
+* Share your package to the devel branch
 
 ### Useful stuff
 
